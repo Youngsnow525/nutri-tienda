@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>nutri-tienda</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+
+
+
+<header id="container-title">
+    <div id="container-text-left">
+        <p>nutricion</p>
+    </div>
+    <div id="container-text-center">
+        <p>inicio</p>
+        <p>sobre mi </p>
+        <p>paginas</p>
+        <p>contactos</p>
+    </div>
+    <div id="container-text-right">
+        <button id="buton-icon-head">
+            <i class="fas fa-shopping-cart"></i>
+            <span id="cart-count">0</span>
+        </button>
+        <button id="buton-text-head">reservar una cita</button>
+    </div>
+    <div id="overlay" class="hidden">
+        
+    </div>
+    <div id="cart-item-list" class="hidden">
+        <h3>carrito de compras</h3>
+        <ul id="item-list"></ul>
+    </div>
+
+
+
+</header>
+
+
+
+<main>
+    <div id="title-main">
+        <h1 id="tienda-text-main">tienda</h1>
+        <p id="sub-text-main">bienvenidos a nuestra tienda de comida saludable y de dieta, ademas de nuestros libros de auto ayuda</p>
+        <form id="filter-form">
+            <label for="filter">fitrar:</label>
+            <select name="filter" id="filter">
+                <option value="alphabeth">por alfabeto</option>
+                <option value="date">fecha</option>
+                <option value="category">categoria</option>
+            </select>
+        </form>
+    </div>
+    <div id="container-products">
+        <div id="tar-product-1" class="tars-all">
+            <img src="breakfast.jpg" alt="">
+            <p>desayuno saludable</p>
+            <p>s/18.00</p>
+            <button class="buy-buton" data-product="desayuno saludable">añadir al carrito</button>
+        </div>
+
+        <div id="tar-product2" class="tars-all">
+            <img src="weigt_loss.jpg" alt="">
+            <p>perdida de peso</p>
+            <p>s/29.00</p>
+            <button class="buy-buton" data-product="perdida de peso">añadir al carrito</button>
+        </div>
+
+        <div id="tar-product-3" class="tars-all">
+            <img src="grilled.jpg" alt="">
+            <p>verduras a la plancha</p>
+            <p>s/15.00</p>
+            <button class="buy-buton" data-product="verduras a la plancha">añadir al carrito</button>
+        </div>
+
+        <div id="tar-product-4" class="tars-all">
+            <img src="fruit_mix.jpg" alt="">
+            <p>ensalada de frutas</p>
+            <p>s/24.00</p>
+            <button class="buy-buton" data-product="ensalada de frutas">añadir al carrito</button>
+        </div>
+
+        <div id="tar-product-5" class="tars-all">
+            <img src="book.png" alt="">
+            <p>el libro de nutricion</p>
+            <p>s/19.00</p>
+            <button class="buy-buton" data-product="el libro de nutricion">añadir al carrito</button>
+        </div>
+
+        <div id="tar-product-6" class="tars-all">
+            <img src="protein_shake.jpg" alt="">
+            <p>los mejores batidos de proteina</p>
+            <p>s/17.00</p>
+            <button class="buy-buton" data-product="los mejores batidos de proteina">añadir al carrito</button>
+        </div>
+    </div>
+
+</main>
+
+
+
+
+<footer>
+
+</footer>
+
+
+
+
+<script src="index.js"></script>
+</body>
+</html>
